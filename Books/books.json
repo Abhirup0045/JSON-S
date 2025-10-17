@@ -1,0 +1,137 @@
+[
+  {
+    "title": "The Art of Learning",
+    "author": "Josh Waitzkin",
+    "description": "An exploration of mastery and performance through the lens of chess and martial arts.",
+    "price": 1890,
+    "category": "Self-Help",
+    "stock": 9,
+    "coverImage": ""
+  },
+  {
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "description": "A deep dive into modern data systems and scalable architectures.",
+    "price": 2750,
+    "category": "Programming",
+    "stock": 6,
+    "coverImage": ""
+  },
+  {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "description": "A memoir about a woman who grows up in a survivalist family and pursues education against all odds.",
+    "price": 1560,
+    "category": "Biography",
+    "stock": 12,
+    "coverImage": ""
+  },
+  {
+    "title": "Man’s Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "description": "A psychiatrist’s reflections on finding purpose through suffering and survival in concentration camps.",
+    "price": 1340,
+    "category": "Psychology",
+    "stock": 15,
+    "coverImage": ""
+  },
+  {
+    "title": "Hooked",
+    "author": "Nir Eyal",
+    "description": "A guide to building habit-forming products using behavioral psychology.",
+    "price": 1425,
+    "category": "Business",
+    "stock": 8,
+    "coverImage": ""
+  },
+  {
+    "title": "The Four Agreements",
+    "author": "Don Miguel Ruiz",
+    "description": "A practical guide to personal freedom based on ancient Toltec wisdom.",
+    "price": 1180,
+    "category": "Philosophy",
+    "stock": 10,
+    "coverImage": ""
+  },
+  {
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "description": "Timeless lessons on wealth, greed, and happiness.",
+    "price": 1635,
+    "category": "Finance",
+    "stock": 13,
+    "coverImage": ""
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "description": "Notes on startups and how to build the future.",
+    "price": 1760,
+    "category": "Business",
+    "stock": 11,
+    "coverImage": ""
+  },
+  {
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow",
+    "description": "A comprehensive introduction to deep learning methods and theory.",
+    "price": 3280,
+    "category": "Programming",
+    "stock": 5,
+    "coverImage": ""
+  },
+  {
+    "title": "Grit",
+    "author": "Angela Duckworth",
+    "description": "The power of passion and perseverance in achieving long-term goals.",
+    "price": 1520,
+    "category": "Self-Help",
+    "stock": 10,
+    "coverImage": ""
+  },
+  {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "description": "A guide to spiritual enlightenment through mindfulness and presence.",
+    "price": 1380,
+    "category": "Spirituality",
+    "stock": 14,
+    "coverImage": ""
+  },
+  {
+    "title": "The Innovator’s Dilemma",
+    "author": "Clayton M. Christensen",
+    "description": "Why great companies fail and how to avoid their mistakes.",
+    "price": 1950,
+    "category": "Business",
+    "stock": 9,
+    "coverImage": ""
+  },
+  {
+    "title": "The Code Breaker",
+    "author": "Walter Isaacson",
+    "description": "The story of Jennifer Doudna and the race to understand and use CRISPR technology.",
+    "price": 2240,
+    "category": "Science",
+    "stock": 7,
+    "coverImage": ""
+  },
+  {
+    "title": "A Short History of Nearly Everything",
+    "author": "Bill Bryson",
+    "description": "A humorous and accessible exploration of science and human discovery.",
+    "price": 2100,
+    "category": "Science",
+    "stock": 10,
+    "coverImage": ""
+  },
+  {
+    "title": "Crucial Conversations",
+    "author": "Kerry Patterson",
+    "description": "Tools for talking when stakes are high and emotions run strong.",
+    "price": 1430,
+    "category": "Communication",
+    "stock": 10,
+    "coverImage": ""
+  }
+]
